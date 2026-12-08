@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# build output
+x64/
+Debug/
+Release/
+
+# vcpkg manifest-mode packages (rebuilt from vcpkg.json)
+vcpkg_installed/

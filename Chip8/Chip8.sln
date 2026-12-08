@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Chip8", "Chip8\Chip8.vcxproj", "{9532175D-4748-434B-82AC-C8521AF86073}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9532175D-4748-434B-82AC-C8521AF86073}.Debug|x64.ActiveCfg = Debug|x64
+		{9532175D-4748-434B-82AC-C8521AF86073}.Debug|x64.Build.0 = Debug|x64
+		{9532175D-4748-434B-82AC-C8521AF86073}.Release|x64.ActiveCfg = Release|x64
+		{9532175D-4748-434B-82AC-C8521AF86073}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E686A38-2D1E-4B4E-93CB-64F99D99D83D}
+	EndGlobalSection
+EndGlobal

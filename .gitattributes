@@ -1,0 +1,5 @@
+* text=auto
+
+# ROMs are raw bytes: never convert line endings
+*.ch8 binary
+*.png binary
